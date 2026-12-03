@@ -449,3 +449,120 @@ footer a {
     animation: none;
   }
 }
+
+/* Chrome DevTools Demonstration Section */
+.devtools-section {
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+}
+
+/* DevTools Section Description */
+.devtools-section p {
+  margin: 15px auto;
+  color: #625982;
+  line-height: 1.6;
+}
+
+/* DevTools Buttons Container */
+.dashboard > .devtools-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px;
+  margin-top: 20px;
+
+  background-color: #ffffff;
+  border: 2px solid #d6ccf1;
+  border-radius: 25px;
+}
+
+/* DevTools Buttons */
+.devtools-buttons button {
+  flex: 1 1 200px;
+  min-height: 52px;
+  padding: 12px;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  font-weight: bold;
+  color: #ffffff;
+
+  border: 2px solid #ffffff;
+  border-radius: 30px;
+  cursor: pointer;
+
+  box-shadow: 0 5px 0 rgba(78, 70, 120, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Individual Console Logging Buttons */
+#log-info {
+  background-color: #9984d2;
+}
+
+#log-warning {
+  background-color: #b28b4e;
+}
+
+#log-error {
+  background-color: #c76b91;
+}
+
+#log-table {
+  background-color: #519eae;
+}
+
+#log-group {
+  background-color: #528e77;
+}
+
+#log-custom {
+  background-color: #8573bd;
+}
+
+/* DevTools Buttons Hover */
+.devtools-buttons button:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 0 rgba(78, 70, 120, 0.2);
+  filter: brightness(1.08);
+}
+
+/* DevTools Buttons Click */
+.devtools-buttons button:active {
+  transform: translateY(3px) scale(0.98);
+  box-shadow: 0 1px 0 rgba(78, 70, 120, 0.2);
+}
+
+/* DevTools Section on Smaller Screens */
+@media screen and (max-width: 600px) {
+  .devtools-buttons button {
+    flex: 1 1 120px;
+  }
+}
+
+/* Reduce DevTools Button Animations for Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .devtools-buttons button {
+    transition: none;
+  }
+
+  .devtools-buttons button:hover,
+  .devtools-buttons button:active {
+    transform: none;
+  }
+}
+/* Browser-Logged Message Buttons */
+
+#cause-404 {
+  background-color: #c76b91;
+}
+
+#cause-typeerror {
+  background-color: #9984d2;
+}
+
+#cause-violation {
+  background-color: #b28b4e;
+}
