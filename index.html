@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+  <title>Mochi's Giga Pet</title>
+  <meta name="description" content="Take care of Mochi, your virtual axolotl">
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Load jQuery library first -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" defer></script>
+
+  <!-- Load Giga Pet JavaScript after jQuery -->
+  <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>Mochi Giga Pet</h1>
+      <p>Take care of Mochi, your virtual axolotl!</p>
+    </header>
+
+    <main>
+      <!-- Pet image -->
+      <section class="pet-image-container">
+        <img
+          class="pet-image"
+          src="images/Mochi.png"
+          alt="Mochi the pixel-art axolotl"
+        >
+      </section>
+
+      <!-- Pet information -->
+      <section class="dashboard">
+        <h2>Meet My Pet!</h2>
+
+        <div>
+          Name: <strong><span class="name"></span></strong>
+        </div>
+
+        <div>
+          Weight: <strong><span class="weight"></span> pounds</strong>
+        </div>
+
+        <div>
+          Mood Meter: <strong><span class="happiness"></span> &#127800;</strong>
+        </div>
+
+        <!-- Pet messages appear after each action -->
+        <!-- .empty() will clear the previous message -->
+        <div class="pet-message-container">
+          <p id="pet-message">
+            Oh, hi! I'm Mochi! Wanna hang out?
+          </p>
+        </div>
+
+        <!-- Pet action buttons -->
+        <div class="button-container">
+          <button class="treat-button" type="button">
+            Give Treat
+          </button>
+
+          <button class="play-button" type="button">
+            Play
+          </button>
+
+          <button class="exercise-button" type="button">
+            Exercise
+          </button>
+
+          <!-- New action button -->
+          <button class="nap-button" type="button">
+            Take a Nap
+          </button>
+        </div>
+
+        <!-- Button to show or hide the care guide -->
+        <!-- .toggle() will control the guide's visibility -->
+        <button class="guide-button" type="button">
+          Show / Hide Care Guide
+        </button>
+
+        <!-- Care guide starts hidden -->
+        <div id="care-guide" style="display: none;">
+          <h3>How to Care for Mochi</h3>
+
+          <p>
+            Give Treat: Increases happiness and weight.
+          </p>
+
+          <p>
+            Play: Increases happiness and decreases weight.
+          </p>
+
+          <p>
+            Exercise: Decreases happiness and weight.
+          </p>
+
+          <p>
+            Take a Nap: Increases happiness without
+            changing weight.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Made with love for Mochi!</p>
+    </footer>
+
+    <!-- jQuery library -->
+    <script
+      src="https://code.jquery.com/jquery-2.2.1.min.js"
+      integrity="sha256-gvQgAFzTH6trSrAWoH1iPo9Xc96QxSZ3feW6kem+O00="
+      crossorigin="anonymous">
+    </script>
+  </body>
+</html>
